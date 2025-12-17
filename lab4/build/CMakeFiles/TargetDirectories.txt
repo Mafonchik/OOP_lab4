@@ -1,0 +1,4 @@
+/home/mafonchik/OOP_lab4/lab4/build/CMakeFiles/lab4.dir
+/home/mafonchik/OOP_lab4/lab4/build/CMakeFiles/clean-all.dir
+/home/mafonchik/OOP_lab4/lab4/build/CMakeFiles/edit_cache.dir
+/home/mafonchik/OOP_lab4/lab4/build/CMakeFiles/rebuild_cache.dir
